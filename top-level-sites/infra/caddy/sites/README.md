@@ -12,7 +12,6 @@ These snippets route each public hostname to its own local container:
 127.0.0.1:8217  agenticboard.com
 127.0.0.1:8218  dilijenz.com
 127.0.0.1:8219  syndesy.com
-127.0.0.1:8220  orchistra.com
 ```
 
 Do not apply these until the containers are running and the DNS A records

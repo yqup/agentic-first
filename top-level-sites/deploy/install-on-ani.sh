@@ -32,10 +32,9 @@ DOMAINS=(
   agenticboard.com
   dilijenz.com
   syndesy.com
-  orchistra.com
 )
 
-PORTS=(8211 8212 8213 8214 8215 8216 8217 8218 8219 8220)
+PORTS=(8211 8212 8213 8214 8215 8216 8217 8218 8219)
 
 say() { printf '==> %s\n' "$*"; }
 fail() { printf 'ERROR: %s\n' "$*" >&2; exit 1; }

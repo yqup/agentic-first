@@ -5,6 +5,8 @@ Product-specific ownership is recorded in
 [`ORCHISTRA-NOTICE.md`](ORCHISTRA-NOTICE.md). Shared repository software
 remains under the repository's top-level MIT License.
 
+Note (26 December 2026): `orchistra.com` has been moved out of this repository and pulled into `yqup/orchistra-core` (under `website/`), where it deploys standalone on port `8223`. It is no longer built or deployed from `top-level-sites/` in this repository.
+
 One local container per public domain. Gamma-fronting containers keep the
 current Gamma design by proxying normal page requests to Gamma. Holding-page
 containers serve a local static launch page. Every container serves local
@@ -36,7 +38,6 @@ domains at the server.
 | `agenticboard.com` | `8217` | `agenticboard_com` |
 | `dilijenz.com` | `8218` | `dilijenz_com` |
 | `syndesy.com` | `8219` | `syndesy_com` |
-| `orchistra.com` | `8220` | `orchistra_com` |
 
 ## Build
 
@@ -85,7 +86,6 @@ Preview links:
 - <http://127.0.0.1:8217/>
 - <http://127.0.0.1:8218/>
 - <http://127.0.0.1:8219/>
-- <http://127.0.0.1:8220/>
 
 Gamma containers pin the upstream Gamma `Host` header to their own domain,
 so those local port previews show the current Gamma design directly. Holding

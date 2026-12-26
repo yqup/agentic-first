@@ -128,17 +128,3 @@ services:
       - ./dist/syndesy.com/www:/srv/site:ro
     tmpfs:
       - /tmp
-
-  orchistra_com:
-    image: node:20-alpine
-    container_name: site-orchistra_com
-    restart: unless-stopped
-    read_only: true
-    user: node
-    command: ["node", "/srv/site/server.mjs"]
-    ports:
-      - "127.0.0.1:8220:8080"
-    volumes:
-      - ./dist/orchistra.com/www:/srv/site:ro
-    tmpfs:
-      - /tmp

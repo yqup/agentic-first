@@ -1,5 +1,7 @@
 # Orchistra ownership and licensing notice
 
+> **Migration note (26 December 2026):** The `orchistra.com` website has been moved out of this repository and pulled into `yqup/orchistra-core` (under `website/`), where it deploys standalone on port `8223`. It is no longer built or deployed from `top-level-sites/` in this repository.
+
 Orchistra and `orchistra.com` are YQUP products.
 
 Copyright (c) 2023-present YQUP Ltd (company number 04811754), registered in

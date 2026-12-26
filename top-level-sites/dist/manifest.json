@@ -142,21 +142,5 @@
     "analytics_north_star": "Move qualified visitors from Tony Wood's owned topical sites to Tonywood.org advisory so public ideas turn into useful advisory conversations.",
     "analytics_site_goal": "Create qualified consulting conversations with businesses that need help preparing, evidencing, and telling a capital-raising story.",
     "primary_conversion": "capital_raise_advisory_conversation"
-  },
-  {
-    "domain": "orchistra.com",
-    "service": "orchistra_com",
-    "mode": "orchistra",
-    "local_port": 8220,
-    "local_preview": "http://127.0.0.1:8220/",
-    "gamma_origin": null,
-    "matomo_site_id": "14",
-    "document_root": "/srv/apps/top-level-sites/current/dist/orchistra.com/www",
-    "container_caddyfile": "/srv/apps/top-level-sites/current/dist/orchistra.com/Caddyfile",
-    "profile": "https://orchistra.com/.well-known/agentic-profile.json",
-    "healthz": "https://orchistra.com/healthz",
-    "analytics_north_star": "Move qualified visitors from Tony Wood's owned topical sites to Tonywood.org advisory so public ideas turn into useful advisory conversations.",
-    "analytics_site_goal": "Measure interest in Orchistra as a control panel for people, AI agents, and company work and as a feeder for the Chief Agentic Officer briefing.",
-    "primary_conversion": "agentic_coordination_product_interest"
   }
 ]

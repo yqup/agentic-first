@@ -72,9 +72,9 @@ The installer:
 - updates `/srv/apps/top-level-sites/current`
 - links `/srv/apps/top-level-sites/shared/.env` into the current release if it
   exists, so private runtime settings can stay outside git and releases
-- starts one container per site on `127.0.0.1:8211` through `8220`
+- starts one container per site on `127.0.0.1:8211` through `8219`
 - serves `/matomo-config.json` and `/static/js/matomo-loader.js` for site IDs
-  `5` through `14`
+  `5` through `13`
 - installs `/etc/caddy/sites/<domain>.caddy` with backups
 - validates and reloads Caddy
 - writes a receipt under `/srv/deploy-state/top-level-sites/receipts/`
