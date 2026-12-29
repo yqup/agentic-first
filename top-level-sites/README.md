@@ -62,6 +62,7 @@ This regenerates:
 - [LinkedIn Open Graph previews](docs/linkedin-open-graph-previews.md)
 - [SNAXK country-map refresh](docs/snaxk-country-map-refresh.md)
 - [YQUP consulting refresh](docs/yqup-consulting-refresh.md)
+- [YQUP Orchistra feature](docs/yqup-orchistra-feature.md)
 - [Orchistra CAO feeder refresh](docs/orchistra-cao-feeder-refresh.md)
 - [Chief Agentic Officer briefing signup](docs/chief-agentic-officer-briefing-signup.md)
 - [Emiror AI holding-page launch](docs/emiror-ai-holding-page-launch.md)

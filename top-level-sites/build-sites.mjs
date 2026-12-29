@@ -73,9 +73,13 @@ for (const site of sites) {
     if (site.page_source && !yqupHtml.includes("<!--@yqup-ecosystem-->")) {
       throw new Error("yqup page_source is missing the <!--@yqup-ecosystem--> placeholder");
     }
+    if (site.orchistra_feature && !yqupHtml.includes("<!--@yqup-orchistra-->")) {
+      throw new Error("yqup page_source is missing the <!--@yqup-orchistra--> placeholder");
+    }
     await writeFile(
       path.join(wwwRoot, "index.html"),
       yqupHtml
+        .replace("<!--@yqup-orchistra-->", () => yqupOrchistraSectionFor(site))
         .replace("<!--@yqup-ecosystem-->", () => yqupEcosystemSectionFor(site))
         .replace("<!--@yqup-agentic-first-->", () => yqupAgenticFirstSectionFor()),
       "utf8",
@@ -2045,6 +2049,36 @@ function yqupAgenticFirstSectionFor() {
       </div>
     </div>
     <div class="cta-row"><span>Want to work out what this means for your team? Let's talk.</span><a class="btn btn-primary" href="#book">Book a conversation</a></div>
+  </div>
+</section>`;
+}
+
+function yqupOrchistraSectionFor(site) {
+  const feature = site.orchistra_feature;
+  if (!feature) return "";
+  const href = trackedOutboundUrlFor(site, feature.url, "orchistra_feature_explore", feature.campaign);
+  return `<section class="orchistra-feature pad" id="orchistra" aria-labelledby="orchistra-title">
+  <div class="wrap">
+    <div class="orchistra-feature-layout">
+      <div class="orchistra-feature-copy">
+        <div class="eyebrow">${escapeHtml(feature.eyebrow)}</div>
+        <h2 id="orchistra-title">Orchistra</h2>
+        <p class="orchistra-promise">${escapeHtml(feature.promise)}</p>
+        <p class="lead">${escapeHtml(feature.lead)}</p>
+        <p class="muted">${escapeHtml(feature.body)}</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="${escapeHtml(href)}"${outboundAttrsFor(site, "orchistra_feature_explore", "source_to_orchistra", feature.campaign)}>Explore Orchistra <span aria-hidden="true">&#8599;</span></a>
+          <a class="btn btn-glass" href="#book">Talk it through with Tony</a>
+        </div>
+      </div>
+      <figure class="orchistra-feature-image">
+        <img src="${escapeHtml(feature.image)}" width="1152" height="864" alt="${escapeHtml(feature.image_alt)}" loading="lazy" decoding="async">
+        <figcaption>A YQUP product <span aria-hidden="true">&middot;</span> People, agents and work, together.</figcaption>
+      </figure>
+    </div>
+    <dl class="orchistra-feature-outcomes">
+      ${feature.outcomes.map((outcome) => `<div><dt>${escapeHtml(outcome.title)}</dt><dd>${escapeHtml(outcome.body)}</dd></div>`).join("\n      ")}
+    </dl>
   </div>
 </section>`;
 }

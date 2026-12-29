@@ -31,6 +31,30 @@
     "brand_assets": {
       "logo": "/assets/yqup-logo.svg"
     },
+    "orchistra_feature": {
+      "eyebrow": "Built at YQUP",
+      "url": "https://www.orchistra.com/",
+      "campaign": "yqup_to_orchistra",
+      "promise": "Your agents work together. You stay in charge.",
+      "lead": "Several AI agents can mean several separate conversations, with you carrying the work between them. Orchistra gives them a shared place to hand work over, show progress and ask for your decision.",
+      "body": "It brings the questions I work on with leaders into everyday practice: who owns the work, what needs your attention, and how you know what happened. Explore Orchistra for yourself, or talk to me about what this could look like in your business.",
+      "image": "/assets/yqup/orchistra-agent-work.webp",
+      "image_alt": "Orchistra's countryside illustration: a shepherd overseeing connected paths across fields, representing people guiding agentic work.",
+      "outcomes": [
+        {
+          "title": "Less passing work around",
+          "body": "Agents can hand tasks and context to one another."
+        },
+        {
+          "title": "A clear view of progress",
+          "body": "See what is moving, what is waiting and what needs you."
+        },
+        {
+          "title": "Decisions stay with people",
+          "body": "Bring the choices that need your judgement back to you."
+        }
+      ]
+    },
     "social_preview": {
       "title": "YQUP | AI clarity for boards, CEOs and operators",
       "description": "Board-level AI clarity, visible ownership and practical operating rhythm.",
@@ -44,6 +68,10 @@
     "contact_background_image": "/assets/yqup/contact-boardroom.webp",
     "image_source": "https://assets.api.gamma.app/5q6puwhhx054y88/screenshots/w5cb4nim4hs17oq/5415qe362jaqfkz/slide/grjI7EPE0TIuq1P42_mCpX8pgnU",
     "assets": [
+      {
+        "source": "assets/yqup/orchistra-agent-work.webp",
+        "target": "assets/yqup/orchistra-agent-work.webp"
+      },
       {
         "source": "assets/yqup-logo.svg",
         "target": "assets/yqup-logo.svg"
@@ -226,7 +254,7 @@
       },
       {
         "name": "Orchistra",
-        "url": "https://orchistra.com/",
+        "url": "https://www.orchistra.com/",
         "campaign": "yqup_to_orchistra",
         "content": "ecosystem_orchistra",
         "label": "Visible coordination",
