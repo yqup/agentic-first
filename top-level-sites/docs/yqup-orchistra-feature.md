@@ -50,11 +50,78 @@ claims are introduced.
 Unrelated PNG differences from the full build were restored from this clean
 worktree's baseline and are excluded from the change.
 
-## Release status
+## Production deployment
 
-Prepared and verified locally. No production deployment is claimed by this note.
-YQUP has a standalone deployment lane; use `deploy/yqup-com/README.md` for release
-preparation and the app-scoped gate. Orchistra's website is deployed separately
-from its own repository and is not changed by this YQUP feature.
+Verified live on 29 December 2026:
 
-Local preview: `http://127.0.0.1:8411/#orchistra`.
+- `https://yqup.com/#orchistra`
+- `https://www.yqup.com/#orchistra`
+- Review: `https://github.com/yqup/agentic-first/pull/2`, merged to `main`.
+- Source commit: `7351da441a0f6240c924bf6ceae140bfa0305193`.
+- Feature commit: `c11814f0c732ea6c851faae2789b1835b0bb4719`.
+- Release: `yqup-com-20261229T214713Z`.
+- Archive SHA-256:
+  `2746fa259fccdd07a2387969f22adb43d1d50e7c617fe96d81c2b9fb35605bcc`.
+- Rollback release: `yqup-com-20261023T080928Z`.
+- Rollback archive SHA-256:
+  `262d9b6fef2b88048d7f28fbb4526b970510469729bad0db3348412a15fd5ec9`.
+
+### JENZ evidence
+
+The exact candidate and installed baseline archives passed a content lifecycle
+rehearsal as the unprivileged `jenz-cursor` user on `srv1362489`. It checked
+per-file hashes over HTTP, rejected a corrupt package, served the candidate,
+restarted the fixture, detected an empty-release failure, rolled back to the
+baseline and re-promoted the candidate. Synthetic state was preserved and the
+fixture listener stopped at completion.
+
+This was a content rehearsal using a temporary standard-library HTTP server,
+not a new container or host-runtime qualification. The packaged Node server,
+contact modules, pinned Compose configuration and Caddy fragment were confirmed
+byte-identical to the installed baseline. No runtime, infrastructure or mail
+configuration changed.
+
+JENZ receipt:
+`/home/jenz-cursor/yqup-content-rehearsal-20261229/yqup-com-20261229T214713Z-lifecycle/receipt.json`.
+
+Rehearsal script SHA-256:
+`614b21471cebeccfa46779a6f58ea22bea70d818adb66b06c809b881c92e770b`.
+
+### ANI evidence
+
+The same checksum-pinned archive was promoted through `yqup-com-deploy-ani`
+using the existing app-specific identity on ROKY. The gate recreated only
+`site-yqup_com`, passed loopback health/profile/Matomo/form-readiness checks,
+confirmed no server-source exposure, validated/reloaded Caddy and passed HTTPS
+edge health checks for apex and `www`.
+
+- Current: `/srv/apps/yqup.com/releases/yqup-com-20261229T214713Z`.
+- Installer receipt:
+  `/srv/deploy-state/yqup.com/receipts/yqup-com-20261229T214713Z.yaml`.
+- Gate receipt:
+  `/srv/deploy-state/yqup.com/receipts/yqup-com-20261229T214713Z.gate.yaml`.
+- Result: `pass` at `2026-12-29T21:50:35Z`.
+- No DNS or secret changes; existing contact settings and stored messages remain
+  in their existing shared locations.
+
+### Public acceptance
+
+Crawler-style requests returned `200` on both hosts for the homepage, health,
+llms, agentic profile, Matomo config/loader, favicon, robots, sitemap, feed,
+manifest, privacy page, social image and new Orchistra artwork.
+
+The public HTML and new image hashes matched the released files exactly. The
+Orchistra destination and campaign attributes were verified, Matomo remains
+site ID `5`, and the public Matomo surface checker passed. Contact readiness
+returned `200` with the expected form-token field; no token was recorded and no
+form was submitted.
+
+Live desktop and mobile visual checks confirmed the section, loaded artwork,
+tracked destination and no horizontal overflow. The live browser console had
+zero errors and warnings.
+
+Receipt copies and the exact rehearsal script are in
+`docs/receipts/yqup-com-20261229T214713Z/`. No email was sent by deployment QA.
+
+YQUP uses its standalone deployment lane. Orchistra's website remains deployed
+separately from its own repository.

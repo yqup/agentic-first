@@ -1,0 +1,17 @@
+release_id: yqup-com-20261229T214713Z
+digest: 2746fa259fccdd07a2387969f22adb43d1d50e7c617fe96d81c2b9fb35605bcc
+installed_at: 2026-12-29T21:50:35Z
+host: srv1339660
+archive: /home/ani-cursor/yqup-com-staging/yqup-com-20261229T214713Z.tar.gz
+app_root: /srv/apps/yqup.com
+current: /srv/apps/yqup.com/current
+previous: /srv/apps/yqup.com/releases/yqup-com-20261023T080928Z
+domain: yqup.com
+container: site-yqup_com
+image: node:24-alpine@sha256:44fce696f38ba8c987c4db89954051000bbd05ffd8d8659ba15ed4a8602e937f
+site_healthz: http://127.0.0.1:8211/healthz
+caddy_backup_dir: /etc/caddy/sites.backups/yqup-com-20261229T214713Z
+takeover_from_shared: false
+settings_file: /srv/apps/yqup.com/shared/yqup-contact.env
+state_dir: /srv/apps/yqup.com/state
+result: pass

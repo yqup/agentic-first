@@ -1,0 +1,20 @@
+app: yqup.com
+release_id: yqup-com-20261229T214713Z
+digest: 2746fa259fccdd07a2387969f22adb43d1d50e7c617fe96d81c2b9fb35605bcc
+source_commit: 7351da441a0f6240c924bf6ceae140bfa0305193
+started_at: 2026-12-29T21:50:07Z
+finished_at: 2026-12-29T21:50:35Z
+previous: /srv/apps/yqup.com/releases/yqup-com-20261023T080928Z
+previous_release: yqup-com-20261023T080928Z
+current: /srv/apps/yqup.com/releases/yqup-com-20261229T214713Z
+archive: /home/ani-cursor/yqup-com-staging/yqup-com-20261229T214713Z.tar.gz
+installer: /usr/local/sbin/install-yqup-site-on-ani
+services_restarted:
+  - site-yqup_com
+caddy_changed: true
+caddy_scope: /etc/caddy/sites/yqup.com.caddy
+dns_changed: false
+secrets_changed: false
+settings_file: /srv/apps/yqup.com/shared/yqup-contact.env (not read by the gate)
+state_dir: /srv/apps/yqup.com/state
+result: pass

@@ -1,0 +1,42 @@
+{
+  "result": "pass",
+  "host": "srv1362489",
+  "production_deployed": false,
+  "scope": "content-only lifecycle; production Node runtime, compose and Caddy unchanged",
+  "runtime": "unprivileged stdlib HTTP fixture on ephemeral loopback port",
+  "provider_calls": 0,
+  "email_submissions": 0,
+  "production_changes": 0,
+  "checks": {
+    "runtime_compose_caddy_contact_unchanged": true,
+    "corrupt_package_rejected": true,
+    "baseline": {
+      "result": "pass",
+      "public_file_hashes_checked": 43
+    },
+    "candidate": {
+      "result": "pass",
+      "public_file_hashes_checked": 44
+    },
+    "restart": {
+      "result": "pass",
+      "public_file_hashes_checked": 44
+    },
+    "synthetic_failure_detected": true,
+    "rollback": {
+      "result": "pass",
+      "public_file_hashes_checked": 43
+    },
+    "repromotion": {
+      "result": "pass",
+      "public_file_hashes_checked": 44
+    }
+  },
+  "state_preserved": true,
+  "candidate_release": "yqup-com-20261229T214713Z",
+  "candidate_sha256": "2746fa259fccdd07a2387969f22adb43d1d50e7c617fe96d81c2b9fb35605bcc",
+  "baseline_release": "yqup-com-20261023T080928Z",
+  "baseline_sha256": "262d9b6fef2b88048d7f28fbb4526b970510469729bad0db3348412a15fd5ec9",
+  "fixture_server_stopped": true,
+  "finished_at": "2026-12-29T21:49:26Z"
+}
